@@ -643,7 +643,7 @@ This experiment studied cache coherence and memory placement with one simple exa
 ## 18. Repository Structure and Reproduction
 
 ```text
-Experiment_4/
+Exp4/
 ├── README.md                              ← this report
 ├── screenshots/                           ← 6 screenshots, renamed in execution order
 │   ├── 01_system_info_ubuntu_nproc_memory_disk.png

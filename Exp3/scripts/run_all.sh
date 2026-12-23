@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Experiment 3 - Synchronization mechanisms in parallel programs
 # Compiles and runs every program, in the same order as the lab (screenshots 01-04).
-# Run inside Ubuntu from the Experiment_3 folder:   bash scripts/run_all.sh
+# Run inside Ubuntu from the Exp3 folder:   bash scripts/run_all.sh
 set -e
 mkdir -p bin
 

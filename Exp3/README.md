@@ -618,7 +618,7 @@ This experiment implemented a race condition and five ways of synchronizing thre
 ## 16. Repository Structure and Reproduction
 
 ```text
-Experiment_3/
+Exp3/
 ├── README.md                          ← this report
 ├── screenshots/                       ← 4 screenshots, renamed in execution order
 │   ├── 01_openmp_check_race_critical_atomic_barrier_semaphore.png

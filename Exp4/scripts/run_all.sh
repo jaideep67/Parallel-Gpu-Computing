@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Experiment 4 - Cache coherence (MSI / MESI / MOESI), false sharing and NUMA memory access
 # Runs every part in the same order as the lab (screenshots 01-06).
-# Run inside Ubuntu from the Experiment_4 folder:   bash scripts/run_all.sh
+# Run inside Ubuntu from the Exp4 folder:   bash scripts/run_all.sh
 set -e
 mkdir -p bin
 

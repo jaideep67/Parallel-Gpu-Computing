@@ -7,7 +7,7 @@ Reads  : ../results/compare_sync_results.csv
 Writes : ../graphs/*.png
          ../results/derived_metrics.csv
 
-Usage  : python scripts/generate_graphs.py   (run from the Experiment_3 folder)
+Usage  : python scripts/generate_graphs.py   (run from the Exp3 folder)
 """
 
 import os

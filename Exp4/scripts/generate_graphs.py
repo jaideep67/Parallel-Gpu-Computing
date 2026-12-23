@@ -9,7 +9,7 @@ Reads  : ../results/coherence_sim_results.csv
 Writes : ../graphs/*.png
          ../results/summary_metrics.csv
 
-Usage  : python scripts/generate_graphs.py   (run from the Experiment_4 folder)
+Usage  : python scripts/generate_graphs.py   (run from the Exp4 folder)
 """
 
 import os
