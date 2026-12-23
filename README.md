@@ -1,6 +1,6 @@
 # Parallel GPU Computing (PGC)
 
-Course laboratory implementations, experiments, and evaluation projects for **Parallel GPU Computing (PGC)** using NVIDIA CUDA, C/C++, and OpenMP.
+Course laboratory implementations, experiments, and evaluation projects for **Parallel GPU Computing (PGC)** using NVIDIA CUDA, C/C++, OpenMP, and PyTorch.
 
 ---
 
@@ -13,7 +13,12 @@ Course laboratory implementations, experiments, and evaluation projects for **Pa
 | [`Exp1/`](Exp1/) | **Experiment 1** | Introduction to CUDA programming and GPU device query. |
 | [`Exp2/`](Exp2/) | **Experiment 2** | Matrix operations and thread indexing in CUDA. |
 | [`Experiment_3/`](Experiment_3/) | **Experiment 3** | Parallel reduction and shared memory optimizations. |
-| [`Experiment_4/`](Experiment_4/) | **Experiment 4** | Convolution and stencil computations on GPUs. |
+| [`Experiment_4/`](Experiment_4/) | **Experiment 4** | Cache coherence (MSI, MESI, MOESI), false sharing, and NUMA memory access analysis. |
+| [`Exp5/`](Exp5/) | **Experiment 5: Neural Network Layers in CUDA** | Two-layer neural network forward pass (MatMul+Bias, ReLU, Sigmoid) comparing CPU vs GPU kernels (20.50× kernel-only, 4.40× end-to-end speedup). |
+| [`Exp6/`](Exp6/) | **Experiment 6: Memory Optimization in CUDA** | Uncoalesced vs. shared-memory coalesced matrix transpose (`4096×4096`, 1.89× speedup, 320.9 GB/s) and naive matmul (`1024×1024`). |
+| [`Exp7/`](Exp7/) | **Experiment 7: GPU Profiling and Utilization** | `torch.profiler` and `nvidia-smi` analysis with pinned memory, dual CUDA streams, and double buffering (2.02× speedup, 47.1% → 87.3% busy). |
+| [`Exp8/`](Exp8/) | **Experiment 8: Mixed Precision Model Training** | FP32 vs. AMP (FP16 `autocast` + `GradScaler`) CNN training on MNIST across batch sizes 32–256 (up to 1.30× faster, 43–61% less memory). |
+| [`PGC_COURSE_PROJECT/`](PGC_COURSE_PROJECT/) | **Course Project (Project 23)** | GPU Cluster Scheduling Simulator for AI Workloads — simulator, literature survey, lab runs, Helios trace evaluation, presentation, and web app. |
 
 ---
 
